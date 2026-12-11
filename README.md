@@ -16,9 +16,14 @@ Kolam GAN learns the visual distribution of Rangoli and Kolam images and produce
 
 ## Architecture
 
-latent vector of 128 values -> generator -> synthetic 64 by 64 RGB Kolam
-
-real or synthetic image -> critic -> Wasserstein score
+```text
+noise (128) → ┌───────────┐ → generated Kolam
+              │ Generator │
+              └───────────┘
+real + generated → ┌────────┐ → Wasserstein score
+                   │ Critic │
+                   └────────┘
+```
 
 The generator upsamples from 4 by 4 to 64 by 64 using transposed convolutions. The critic downsamples to one score. Gradient penalty constrains critic gradients for more stable training.
 
