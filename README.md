@@ -49,11 +49,11 @@ python -m venv .venv
 
 pip install -r requirements.txt
 
-kaggle datasets download -d OWNER/rangoli_images -p data --unzip
+kaggle datasets download -d ashish369/rangoli-images -p data --unzip
 
 python train.py --data data --epochs 150 --batch-size 64
 
-Replace OWNER with the Kaggle dataset owner. The repository intentionally does not store dataset images or Kaggle credentials.
+The verified dataset is https://www.kaggle.com/datasets/ashish369/rangoli-images. The repository intentionally does not store dataset images or Kaggle credentials.
 
 ## Inference API reference
 
